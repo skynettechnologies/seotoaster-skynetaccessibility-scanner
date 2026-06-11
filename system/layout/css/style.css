@@ -1,0 +1,464 @@
+body {
+    font-family: -apple-system, "Avenir Next", "Segoe UI", BlinkMacSystemFont, Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.h1,
+.h2,
+.h3,
+.h4,
+.h5,
+.h6 {
+    margin-bottom: .5rem;
+    font-weight: 700;
+    line-height: 1.2;
+    /*color: #420083*/
+}
+a {
+    color: #420083;
+    text-decoration: none;
+    background-color: rgba(0, 0, 0, 0)
+}
+a,
+.link {
+    color: #420083
+}
+.mb-30 {
+    margin-bottom: 30px !important
+}
+.three-col {
+    column-count: 3;
+    column-gap: 3rem
+}
+.three-col > * {
+    -webkit-column-break-inside: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid
+}
+.no-pad {
+    padding: 0
+}
+/*.btn {
+    display: inline-block;
+    font-weight: 700;
+    color: #212529;
+    text-align: center;
+    vertical-align: middle;
+    user-select: none;
+    background-color: rgba(0, 0, 0, 0);
+    border: 1px solid rgba(0, 0, 0, 0);
+    padding: .375rem 1.875rem;
+    font-size: .875rem;
+    line-height: 1.5;
+    border-radius: 1em;
+    transition: color .15s ease-in-out, background-color .15s ease-in-out, border-color .15s ease-in-out, box-shadow .15s ease-in-out
+}*/
+.btn-outlined-primary {
+    border: 2px solid #6954bf;
+    background-color: #6954bf;
+    color: #fff
+}
+.btn-outlined-primary:hover,
+.btn-outlined-primary:focus {
+    background-color: #420083;
+    border-color: #420083;
+    color: #fff
+}
+.btn-primary {
+    color: #fff;
+    background-color: #420083;
+    border-color: #420083
+}
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: #420083;
+    border-color: #420083
+}
+.btn-warning {
+    color: #212529;
+    background-color: #ffc107;
+    border-color: #ffc107
+}
+.btn.btn-danger {
+    color: #fff;
+    background-color: #dc3545;
+    border-color: #dc3545
+}
+.shopify-wrap-block {
+    margin: 2em 0em
+}
+.nav-tabs {
+    margin-bottom: 2em;
+    justify-content: center;
+    border-bottom: none;
+    margin-top: 1em
+}
+@media only screen and (max-width: 767px) {
+    .nav-tabs {
+        flex-direction: column
+    }
+}
+.nav-tabs .nav-item {
+    flex: 1
+}
+.nav-tabs .nav-link {
+    border: 1px solid #ddd;
+    border-radius: 0;
+    color: #420083;
+    padding: 8px 62px;
+    display: block;
+    width: 100%;
+    padding: 12px 10px 12px;
+    font-size: 15px;
+    font-weight: bold;
+    height: 100%
+}
+.nav-tabs .nav-link.active {
+    border: 1px solid #ddd;
+    background-color: #420083;
+    color: #fff
+}
+.nav-tabs .nav-link:hover,
+.nav-tabs .nav-link:focus {
+    color: #fff;
+    background-color: #420083
+}
+.set-width {
+    max-width: 950px;
+    margin: 0 auto
+}
+.price-wrapper .heading-wrapper {
+    text-align: center;
+    margin-bottom: 30px
+}
+.price-wrapper .heading-wrapper span {
+    display: block;
+    font-size: 17px;
+    font-weight: 700;
+    color: #420083;
+    margin-bottom: 10px
+}
+.price-wrapper .heading-wrapper h2 {
+    font-size: 36px;
+    color: #000
+}
+.price-wrapper .price-packages {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 40px
+}
+@media only screen and (min-width: 992px) {
+    .price-wrapper .price-packages {
+        flex-direction: row;
+        margin-left: -15px;
+        margin-right: -15px
+    }
+}
+.price-wrapper .price-packages .package {
+    flex: 0 0 100%;
+    width: 100%;
+    padding: 30px;
+    text-align: center;
+    background-color: #f8f9fc;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, .08);
+    margin-bottom: 30px
+}
+@media only screen and (min-width: 992px) {
+    .price-wrapper .price-packages .package {
+        flex: 0 0 calc(33.3333% - 30px);
+        width: calc(33.3333% - 30px);
+        padding: 50px 12px;
+        margin-left: 15px;
+        margin-right: 15px;
+        margin-bottom: 0
+    }
+}
+.price-wrapper .price-packages .package img {
+    margin-bottom: 30px
+}
+.price-wrapper .price-packages .package h3 {
+    font-size: 22px;
+    color: #000;
+    margin-bottom: 30px
+}
+.price-wrapper .price-packages .package .view {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 20px
+}
+.price-wrapper .price-packages .package .view span {
+    padding: 5px 15px;
+    font-weight: 700;
+    color: #fff;
+    border-radius: 100px;
+    background-color: #420083;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, .08)
+}
+.price-wrapper .price-packages .package .price {
+    font-size: 26px;
+    font-weight: 700;
+    color: #420083;
+    margin-bottom: 30px
+}
+.price-wrapper .price-packages .btn {
+    font-size: 18px;
+    border-radius: 5px;
+    padding: 8px 35px
+}
+.price-wrapper .price-packages .btn.btn-sm {
+    padding: .375rem .9375rem
+}
+.price-wrapper .includes-wrapper {
+    background: #e9efff;
+    background: -moz-linear-gradient(90deg, #e9efff 0%, #eaf0ff 50%, white 100%);
+    background: -webkit-linear-gradient(90deg, #e9efff 0%, #eaf0ff 50%, white 100%);
+    background: linear-gradient(90deg, #e9efff 0%, #eaf0ff 50%, white 100%);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#e9efff", endColorstr="#ffffff", GradientType=1);
+    border-radius: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    max-width: 950px;
+    margin: 0 auto
+}
+@media only screen and (min-width: 768px) {
+    .price-wrapper .includes-wrapper {
+        flex-direction: row
+    }
+}
+@media only screen and (min-width: 992px) {
+    .price-wrapper .includes-wrapper {
+        padding: 50px 90px
+    }
+}
+.price-wrapper .includes-wrapper h3 {
+    font-size: 22px;
+    color: #000;
+    margin-bottom: 20px
+}
+@media only screen and (min-width: 768px) {
+    .price-wrapper .includes-wrapper > div {
+        flex: 0 0 calc(50% - 30px);
+        width: calc(50% - 30px);
+        margin-left: 15px;
+        margin-right: 15px
+    }
+}
+.price-wrapper .includes-wrapper > div.left {
+    text-align: center;
+    margin-bottom: 30px
+}
+@media only screen and (min-width: 768px) {
+    .price-wrapper .includes-wrapper > div.left {
+        text-align: right;
+        margin-bottom: 0
+    }
+}
+.price-wrapper .includes-wrapper > div.left img {
+    max-height: 150px
+}
+.price-wrapper .includes-wrapper > div.right {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center
+}
+@media only screen and (min-width: 768px) {
+    .price-wrapper .includes-wrapper > div.right {
+        text-align: left
+    }
+}
+.price-wrapper .includes-wrapper > div.right a {
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: underline
+}
+.report-cta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #fff2b6;
+    border-radius: 8px;
+    padding: 30px 15px;
+    margin-top: 40px;
+    margin-bottom: 50px
+}
+@media only screen and (min-width: 1240px) {
+    .report-cta {
+        flex-direction: row;
+        padding: 30px
+    }
+}
+.report-cta .text {
+    text-align: center;
+    margin-bottom: 20px
+}
+@media only screen and (min-width: 1240px) {
+    .report-cta .text {
+        text-align: left;
+        padding-right: 15px;
+        margin-bottom: 0
+    }
+}
+.report-cta .text h3 {
+    display: inline-block;
+    width: 100%;
+    font-size: 22px;
+    line-height: 35px;
+    color: #726a46;
+    font-weight: 400;
+    margin-top: 0;
+    margin-bottom: 0
+}
+.report-cta .text p {
+    font-size: 18px;
+    line-height: 32px;
+    color: #26282d;
+    margin-bottom: 0
+}
+.report-cta .btn {
+    padding: 11px 35px;
+    font-size: 21px;
+    line-height: 26px;
+    text-transform: none;
+    font-weight: 600;
+    border-radius: 5px
+}
+.your-plan-block {
+    margin: 0 auto 40px;
+    border-radius: 19px;
+    background: #e9efff;
+    padding: 27px 20px 15px 20px
+}
+.your-plan-block .installed-free {
+    display: flex;
+    align-items: center;
+    flex-flow: wrap;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 22px;
+    letter-spacing: -0.08px;
+    margin: 0;
+    padding-bottom: 10px
+}
+.your-plan-block .installed-free img {
+    margin: 0 11px 0 -6px;
+    width: 28px
+}
+.your-plan-block .heading {
+    margin-bottom: 14px
+}
+.your-plan-block ul li {
+    color: #170b06;
+    font-size: 17px;
+    line-height: 17px;
+    letter-spacing: -0.08px;
+    position: relative;
+    padding-bottom: 10px;
+    padding-left: 41px
+}
+.your-plan-block ul li:before {
+    content: "";
+    position: absolute;
+    left: 2px;
+    top: -1px;
+    width: 18px;
+    height: 18px;
+    display: block;
+    background-repeat: no-repeat;
+    background-image: url(../images/checkbox.svg)
+}
+
+body #load {
+    background-color: #fff;
+    display: block;
+    height: 100%;
+    overflow: hidden;
+    position: fixed;
+    width: 100%;
+    z-index: 9901;
+    opacity: 1;
+    visibility: visible;
+    -webkit-transition: all .35s ease-out;
+    transition: all .35s ease-out;
+    top: 0;
+    left: 0
+}
+body #load .load-wrap {
+    width: 100%;
+    height: 100%;
+    background-position: center center;
+    background-repeat: no-repeat;
+    text-align: center;
+    display: -webkit-flex;
+    display: -moz-flex;
+    display: -ms-flexbox;
+    display: -ms-flex;
+    display: flex;
+    -webkit-align-items: center;
+    -moz-align-items: center;
+    -ms-align-items: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-flex-flow: column wrap;
+    -moz-flex-flow: column wrap;
+    -ms-flex-flow: column wrap;
+    flex-flow: column wrap;
+    -webkit-justify-content: center;
+    -moz-justify-content: center;
+    -ms-flex-pack: center;
+    -ms-justify-content: center;
+    justify-content: center
+}
+body #load .load-wrap img,
+body #load .load-wrap svg {
+    height: 85px;
+    max-width: 85%;
+    width: auto
+}
+body #load .text-wrapper {
+    color: #420083;
+    font-weight: bold;
+    font-size: 18px;
+    position: relative;
+    display: inline-block
+}
+body #load .text-wrapper::before {
+    content: "";
+    box-sizing: border-box;
+    display: inline-block;
+    width: 17px;
+    height: 17px;
+    margin-right: 7px;
+    border-radius: 50%;
+    border-top: 2px solid #240090;
+    border-right: 2px solid rgba(0, 0, 0, 0);
+    animation: spinner .6s linear infinite;
+    border-left: 2px solid #240090;
+    border-bottom: 2px solid #240090;
+    vertical-align: middle
+}
+@keyframes spinner {
+    to {
+        transform: rotate(360deg)
+    }
+}
+body #load.loader-removed {
+    opacity: 0;
+    visibility: hidden
+}
+.load-wrap .img-wrapper {
+    margin-bottom: 1em
+}
+span.discount {
+    font-size: 1.25rem;
+    color: #000;
+    font-weight: 500;
+    display: block
+}
